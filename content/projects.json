@@ -36,28 +36,60 @@
       "en": "Atypical Protocol",
       "year": "2026",
       "image": "/assets/uploads/비정형프로토콜 포스터.png",
-      "descKo": "산업 공간과 동시대 예술의 접점을 탐색하는 전시기획. 전시 기록과 본인의 역할은 추후 추가합니다.",
-      "descEn": "An exhibition exploring the intersection of industry and contemporary art. Documentation and credits to be added.",
+      "descKo": "산업 공간과 동시대 예술의 접점을 모색하는 전시.",
+      "descEn": "An exhibition exploring the intersection of industrial spaces and contemporary art.",
       "blocks": [
         {
-          "headingKo": "기획 배경 및 목적",
-          "headingEn": "Background & concept",
+          "headingKo": "전시서문",
+          "headingEn": "Curatorial Statement",
+          "textKo": "“Mountain peaks do not float unsupported”\n  산봉우리는 아무런 지지 없이 떠 있지 않는다.\n\n존 듀이는 예술과 일상의 관계를 설명하며 산봉우리를 떠올린다. 높이 솟은 봉우리가 그것을 이루는 대지와 이어져 있듯, 예술 또한 사람들이 살아가며 겪는 경험과 연결되어 있다. 이러한 관점은 작품이 무엇을 표현하는지와 함께, 그것이 어떤 환경에서 누구와 만나는지를 묻게 한다. 작품을 바라보는 사람의 기억과 감각, 작품이 놓인 장소와 그곳에서 보내는 시간은 감상의 조건이 된다. \n\n산업 공간을 생산성과 효율의 관점에서 바라볼 때, 그곳에서 일하는 사람들은 주어진 업무와 역할을 중심으로 이해된다. 무엇을 만들고, 어떤 문제를 해결하며, 얼마나 정확한 결과를 이끌어내는가는 산업 현장을 설명하는 중요한 기준이다. 그러나 이러한 기준만으로 그 공간에서 이루어지는 삶 전체를 설명할 수 있는가? 같은 업무 환경에 속한 사람들도 서로 다른 기억과 관심, 감각과 취향을 지닌 채 하루를 살아간다. 직무를 통해 드러나는 전문성과 더불어, 업무의 언어로는 충분히 표현되지 않는 경험들이 그곳에 함께 존재한다. 《비정형 프로토콜 Atypical Protocol》은 산업 공간을 바라보는 시선이 어디에 머무르고 무엇을 지나치는지 질문하며, 일하는 장소 안에서 예술을 만나고 감상을 나눌 가능성에 주목한다.\n\n수치와 규칙, 반복되는 명령과 정교하게 설계된 매뉴얼은 기술과 산업을 작동시키는 ‘프로토콜(Protocol)’을 구성한다. 정해진 절차와 방식은 복잡한 공정을 연결하고, 서로 다른 사람들의 협력을 가능하게 하며, 안정적인 결과를 만들어내는 기반이 된다. 그 안에는 현장에서 축적된 숙련과 상황을 읽는 판단, 문제를 해결하기 위한 창의적인 시도가 함께 작용한다. 이번 전시는 이러한 산업의 질서에 예술을 만나는 경험을 더하고자 한다. 공간의 기능과 사람의 역할을 중심으로 조직되어 온 일상에 작품이 놓일 때, 그곳을 바라보고 사용하는 방식에는 어떤 변화가 생길 수 있을까. 익숙한 동선에서 잠시 시선을 멈추거나 동료와 작품에 관한 이야기를 나누는 일은, 업무로 연결된 사람들이 서로를 새롭게 이해할 계기를 마련한다.\n\n‘비정형(Atypical)’은 이처럼 정해진 역할과 익숙한 해석만으로는 예상하기 어려운 만남을 가리킨다. 작품 앞에서 관람자는 자신의 경험을 바탕으로 의미를 발견한다. 재료와 구조를 다뤄 온 지식, 오랜 관찰을 통해 형성된 감각, 개인의 삶에서 비롯된 기억은 같은 작품을 서로 다르게 읽게 한다. 예술가가 제안한 이미지에 이러한 해석이 더해지면 작품의 의미는 처음의 의도를 넘어 확장된다. ‘비정형 프로토콜’은 각자의 질서와 전문성을 지닌 사람들이 작품을 매개로 만나되, 그 만남의 결과를 미리 정해두지 않는 관계의 가능성을 제안한다.",
+          "textEn": "## Curatorial Statement\n\n*“Mountain peaks do not float unsupported.”*\n\nIn describing the relationship between art and everyday life, John Dewey invokes the image of a mountain peak. Just as a towering summit remains connected to the ground from which it rises, art is inseparable from the experiences of everyday life. This perspective invites us to consider not only what an artwork expresses, but also the circumstances in which it is encountered and the people who encounter it. The memories and perceptions of the viewer, the place in which the artwork is situated, and the time spent there all shape the conditions of aesthetic experience.\n\nWhen industrial spaces are viewed through the lens of productivity and efficiency, the people who work within them are often understood primarily in terms of their assigned tasks and professional roles. What they produce, which problems they solve, and how precisely they achieve their intended outcomes are important criteria for understanding industrial environments. Yet can these criteria alone account for the entirety of life within such spaces? Even those who share the same working environment carry distinct memories, interests, sensibilities, and tastes throughout their daily lives. Alongside the expertise expressed through their professional roles exist experiences that cannot be fully articulated in the language of work. *Atypical Protocol* questions what our perception of industrial spaces tends to focus on and what it overlooks, exploring the possibility of encountering art and sharing aesthetic experiences within the workplace.\n\nNumerical values, rules, repetitive commands, and meticulously designed manuals constitute the protocols through which technology and industry operate. Established procedures and methods connect complex processes, enable collaboration among individuals, and provide the foundation for reliable outcomes. Within these systems, accumulated expertise, situational judgment, and creative approaches to problem-solving also come into play. This exhibition seeks to introduce the experience of encountering art into this existing industrial order. When artworks enter an everyday environment organized around spatial functions and professional roles, how might the ways in which that environment is perceived and inhabited begin to change? Pausing along a familiar route or exchanging thoughts about an artwork with a colleague can create opportunities for people connected through work to understand one another in new ways.\n\nThe term *atypical* refers to encounters that cannot be readily anticipated through prescribed roles or familiar modes of interpretation. In front of an artwork, viewers discover meaning through their own experiences. Knowledge acquired through working with materials and structures, sensibilities developed through years of observation, and memories drawn from personal lives allow the same artwork to be interpreted in different ways. As these interpretations converge with the images proposed by the artists, the meaning of the artwork extends beyond its original intention. *Atypical Protocol* proposes the possibility of relationships in which individuals, each possessing their own systems of order and forms of expertise, encounter one another through art without predetermining the outcomes of those encounters.",
           "_block": "text"
+        }
+      ],
+      "photoGallery": [
+        {
+          "image": "/assets/uploads/5.png",
+          "captionKo": "전시전경 1",
+          "captionEn": "Exhibition View 1"
         },
         {
-          "headingKo": "역할 및 기여",
-          "headingEn": "Role & contribution",
-          "_block": "text"
+          "image": "/assets/uploads/2.png",
+          "captionKo": "전시전경 2",
+          "captionEn": "Exhibition View 2"
         },
         {
-          "headingKo": "진행 과정",
-          "headingEn": "Process",
-          "_block": "text"
+          "image": "/assets/uploads/6.png",
+          "captionKo": "전시전경 3",
+          "captionEn": "Exhibition View 3"
         },
         {
-          "headingKo": "결과 및 기록",
-          "headingEn": "Outcome & documentation",
-          "_block": "text"
+          "image": "/assets/uploads/4.png",
+          "captionKo": "전시전경 4",
+          "captionEn": "Exhibition View 4"
+        },
+        {
+          "image": "/assets/uploads/3.png",
+          "captionKo": "전시전경 5",
+          "captionEn": "Exhibition View 5"
+        },
+        {
+          "image": "/assets/uploads/1.png",
+          "captionKo": "전시전경 6",
+          "captionEn": "Exhibition View 6"
+        },
+        {
+          "image": "/assets/uploads/pt.jpg",
+          "captionKo": "기획발표",
+          "captionEn": "Presentation"
+        },
+        {
+          "image": "/assets/uploads/답사.jpg",
+          "captionKo": "현장답사",
+          "captionEn": "Site Visit"
+        },
+        {
+          "image": "/assets/uploads/비정형프로토콜 포스터-1.png"
         }
       ]
     },
