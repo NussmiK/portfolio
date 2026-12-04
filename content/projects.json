@@ -2,218 +2,173 @@
   "categories": [
     {
       "id": "exhibitions",
-      "labelEn": "Exhibitions",
-      "labelKo": ""
-    },
-    {
-      "id": "cultural-projects",
-      "labelEn": "Cultural Projects",
-      "labelKo": ""
+      "labelEn": "Exhibitions"
     },
     {
       "id": "works",
-      "labelEn": "Works",
-      "labelKo": ""
+      "labelEn": "Works"
     },
     {
       "id": "research-writing",
-      "labelEn": "Research & Writing",
-      "labelKo": ""
+      "labelEn": "Research & Writing"
     },
     {
       "id": "media-content",
-      "labelEn": "Media & Content",
-      "labelKo": ""
+      "labelEn": "Media & Content"
+    },
+    {
+      "id": "activities",
+      "labelEn": "Activities"
+    },
+    {
+      "id": "press",
+      "labelEn": "Press"
     }
   ],
   "projects": [
     {
       "id": "atypical",
+      "categories": [
+        "exhibitions"
+      ],
+      "featured": false,
       "ko": "비정형 프로토콜",
       "en": "Atypical Protocol",
+      "year": "2025",
       "cover": "Atypical\nProtocol",
       "color": "#c6c2b5",
       "descKo": "산업 공간과 동시대 예술의 접점을 탐색하는 전시기획. 전시 기록과 본인의 역할은 추후 추가합니다.",
       "descEn": "An exhibition exploring the intersection of industry and contemporary art. Documentation and credits to be added.",
-      "year": "2025",
-      "image": "",
-      "altKo": "",
-      "altEn": "",
       "blocks": [
         {
-          "_block": "text",
           "headingKo": "기획 배경 및 목적",
           "headingEn": "Background & concept",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         },
         {
-          "_block": "text",
           "headingKo": "역할 및 기여",
           "headingEn": "Role & contribution",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         },
         {
-          "_block": "text",
           "headingKo": "진행 과정",
           "headingEn": "Process",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         },
         {
-          "_block": "text",
           "headingKo": "결과 및 기록",
           "headingEn": "Outcome & documentation",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         }
-      ],
-      "categories": [
-        "exhibitions"
-      ],
-      "featured": false
+      ]
     },
     {
       "id": "body",
+      "categories": [
+        "works"
+      ],
+      "featured": false,
       "ko": "신체 유지 프로젝트",
       "en": "Body Maintenance",
+      "year": "2026",
       "cover": "Body\nMaintenance",
       "color": "#aab6b2",
       "descKo": "개인 의료 기록을 출발점으로 신체와 사회적 조건의 관계를 탐색하는 매체 실험.",
       "descEn": "A media experiment exploring the body and social conditions through personal medical records.",
-      "year": "2026",
-      "image": "",
-      "altKo": "",
-      "altEn": "",
       "blocks": [
         {
-          "_block": "text",
           "headingKo": "기획 배경 및 목적",
           "headingEn": "Background & concept",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         },
         {
-          "_block": "text",
           "headingKo": "역할 및 기여",
           "headingEn": "Role & contribution",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         },
         {
-          "_block": "text",
           "headingKo": "진행 과정",
           "headingEn": "Process",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         },
         {
-          "_block": "text",
           "headingKo": "결과 및 기록",
           "headingEn": "Outcome & documentation",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         }
-      ],
-      "categories": [
-        "works"
-      ],
-      "featured": false
+      ]
     },
     {
       "id": "local",
+      "categories": [
+        "research-writing"
+      ],
+      "featured": false,
       "ko": "인천 지역문화행사 연구",
       "en": "Local Cultural Research",
+      "year": "2026",
       "cover": "Local\nCulture",
       "color": "#d4c3a8",
       "descKo": "지역문화행사의 운영 및 생산 구조를 분석하는 연구.",
       "descEn": "Research into the organizational and production structures of local cultural events.",
-      "year": "2026",
-      "image": "",
-      "altKo": "",
-      "altEn": "",
       "blocks": [
         {
-          "_block": "text",
           "headingKo": "기획 배경 및 목적",
           "headingEn": "Background & concept",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         },
         {
-          "_block": "text",
           "headingKo": "역할 및 기여",
           "headingEn": "Role & contribution",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         },
         {
-          "_block": "text",
           "headingKo": "진행 과정",
           "headingEn": "Process",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         },
         {
-          "_block": "text",
           "headingKo": "결과 및 기록",
           "headingEn": "Outcome & documentation",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         }
-      ],
-      "categories": [
-        "research-writing"
-      ],
-      "featured": false
+      ]
     },
     {
       "id": "museum",
+      "categories": [
+        "research-writing"
+      ],
+      "featured": false,
       "ko": "박물관의 디지털 전환 연구",
       "en": "Museum Digital Transformation",
+      "year": "2026",
       "cover": "Beyond the\nMuseum",
       "color": "#b9c0c9",
       "descKo": "박물관의 디지털 전환과 교육 콘텐츠를 다루는 연구.",
       "descEn": "Research into museum digital transformation and educational content.",
-      "year": "2026",
-      "image": "",
-      "altKo": "",
-      "altEn": "",
       "blocks": [
         {
-          "_block": "text",
           "headingKo": "기획 배경 및 목적",
           "headingEn": "Background & concept",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         },
         {
-          "_block": "text",
           "headingKo": "역할 및 기여",
           "headingEn": "Role & contribution",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         },
         {
-          "_block": "text",
           "headingKo": "진행 과정",
           "headingEn": "Process",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         },
         {
-          "_block": "text",
           "headingKo": "결과 및 기록",
           "headingEn": "Outcome & documentation",
-          "textKo": "",
-          "textEn": ""
+          "_block": "text"
         }
-      ],
-      "categories": [
-        "research-writing"
-      ],
-      "featured": false
+      ]
     }
   ]
 }
