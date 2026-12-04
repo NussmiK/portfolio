@@ -23,7 +23,37 @@ function safeUrl(v){try{const u=new URL(v);return ['https:','http:'].includes(u.
 function youtube(v){try{const u=new URL(v);let id='';if(u.hostname==='youtu.be')id=u.pathname.split('/')[1];else if(['youtube.com','www.youtube.com','m.youtube.com','www.youtube-nocookie.com'].includes(u.hostname))id=u.searchParams.get('v')||u.pathname.match(/^\/(?:embed|shorts|live)\/([^/]+)/)?.[1];return /^[\w-]{11}$/.test(id||'')?'https://www.youtube-nocookie.com/embed/'+id:''}catch{return ''}}
 function figure(b){if(!media(b.image))return null;const f=node('figure');f.append(image(b.image,tr(b,'alt')||tr(b,'caption')));if(tr(b,'caption'))f.append(node('figcaption',tr(b,'caption')));return f}
 function renderBlocks(container,blocks){if(!container)return;container.replaceChildren();for(const b of Array.isArray(blocks)?blocks:[]){if(!b)continue;const el=node('section','','content-block block-'+b._block);const heading=tr(b,'heading');if(heading)el.append(node('h2',heading));switch(b._block){case 'text':if(tr(b,'text'))el.append(node('p',tr(b,'text')));break;case 'image':{const f=figure(b);if(f)el.append(f);break}case 'gallery':{const grid=node('div','','block-gallery');for(const g of b.images||[]){const f=figure(g);if(f)grid.append(f)}if(grid.children.length)el.append(grid);break}case 'video':{const url=youtube(b.url);if(url){const iframe=node('iframe');iframe.src=url;iframe.title=heading||'YouTube video';iframe.loading='lazy';iframe.allowFullscreen=true;iframe.referrerPolicy='strict-origin-when-cross-origin';el.append(iframe);if(tr(b,'caption'))el.append(node('p',tr(b,'caption'),'block-caption'))}break}case 'pdf':case 'link':{const url=b._block==='pdf'?media(b.file):safeUrl(b.url);if(url){const a=node('a',tr(b,'label')||(b._block==='pdf'?'PDF / File':'External link')+' ↗','block-link');a.href=url;a.target='_blank';a.rel='noopener noreferrer';el.append(a)}break}case 'quote':if(tr(b,'text')){el.append(node('blockquote',tr(b,'text')));if(tr(b,'source'))el.append(node('cite',tr(b,'source')))}break;case 'divider':el.append(node('div',tr(b,'label'),'section-head'));break;default:continue}if(el.children.length)container.append(el)}}
-function renderDetail(){if(!isDetail)return;const p=projects.find(x=>x.id===id);if(!p){text('#project-title',lang==='ko'?'프로젝트를 찾을 수 없습니다':'Project not found');$('#next-project').hidden=true;return}document.title=projectTitle(p)+' — Taeyang Kim';text('#project-title',projectTitle(p));text('#project-type',projectCategoryLabel(p));text('#project-year',p.year||'');$('#project-cover').replaceChildren(cover(p));text('#project-summary',tr(p,'desc'));renderBlocks($('#project-blocks'),p.blocks);const order=orderedProjects();const next=order[(order.indexOf(p)+1)%order.length];$('#next-project').hidden=projects.length<2;$('#next-project').href=path(next);text('#next-title',projectTitle(next))}
+// Dedicated bottom gallery; existing cover remains the list thumbnail.
+function renderProjectGallery(p){
+  const section=$('#project-cover'), blocks=$('#project-blocks');
+  if(!section||!blocks)return;
+  section.className='detail-photo-gallery';
+  blocks.after(section);
+  section.replaceChildren();
+  const items=[], seen=new Set();
+  for(const g of Array.isArray(p.photoGallery)?p.photoGallery:[]){
+    if(!g||!media(g.image)||seen.has(media(g.image)))continue;
+    items.push(g);seen.add(media(g.image));
+  }
+  if(media(p.image)&&!seen.has(media(p.image)))items.push({image:p.image,altKo:p.altKo||p.ko,altEn:p.altEn||p.en});
+  section.hidden=!items.length;
+  if(!items.length)return;
+  section.append(node('div','PHOTO GALLERY','section-head'));
+  section.append(node('h2',lang==='ko'?'사진 갤러리':'Photo Gallery','photo-gallery-title'));
+  const grid=node('div','','detail-photo-grid');
+  for(const g of items){
+    const f=node('figure');
+    const a=node('a','','photo-gallery-link');
+    a.href=media(g.image);a.target='_blank';a.rel='noopener noreferrer';
+    const alt=tr(g,'alt')||tr(g,'caption')||projectTitle(p);
+    a.setAttribute('aria-label',alt+(lang==='ko'?' — 원본 이미지 열기 (새 탭)':' — Open original image (new tab)'));
+    a.append(image(g.image,alt));f.append(a);
+    const caption=tr(g,'caption');if(caption)f.append(node('figcaption',caption));
+    grid.append(f);
+  }
+  section.append(grid);
+}
+function renderDetail(){if(!isDetail)return;const p=projects.find(x=>x.id===id);if(!p){text('#project-title',lang==='ko'?'프로젝트를 찾을 수 없습니다':'Project not found');$('#next-project').hidden=true;return}document.title=projectTitle(p)+' — Taeyang Kim';text('#project-title',projectTitle(p));text('#project-type',projectCategoryLabel(p));text('#project-year',p.year||'');text('#project-summary',tr(p,'desc'));renderBlocks($('#project-blocks'),p.blocks);renderProjectGallery(p);const order=orderedProjects();const next=order[(order.indexOf(p)+1)%order.length];$('#next-project').hidden=projects.length<2;$('#next-project').href=path(next);text('#next-title',projectTitle(next))}
 function renderProfile(){if(!Object.keys(profile).length)return;const n=$('#profile-name');if(n){const dot=document.createElement('span');dot.textContent='.';n.replaceChildren(document.createTextNode(profile.nameFirst||'Taeyang'),document.createElement('br'),document.createTextNode(profile.nameLast||'Kim'),dot)}['subtitle','intro'].forEach(k=>text('#profile-'+k,tr(profile,k)));renderBlocks($('#profile-blocks'),profile.blocks);const portrait=$('#profile-portrait');if(portrait)portrait.replaceChildren(...(media(profile.portrait)?[image(profile.portrait,'Profile')]:[]));const cv=$('#cv-list');if(cv){cv.replaceChildren();for(const s of profile.cvSections||[]){const entries=Array.isArray(s.entries)?s.entries:[];if(!entries.length)continue;const section=node('section','','cv-section');section.append(node('h3',tr(s,'title'),'cv-section-title'));for(const e of entries){const row=node('div','','cv-row cv-entry');row.append(node('span',e.year||'','cv-year'));const body=node('div','','cv-entry-body');body.append(node('div',tr(e,'title'),'cv-entry-title'));if(tr(e,'description'))body.append(node('p',tr(e,'description'),'cv-entry-description'));row.append(body);section.append(row)}cv.append(section)}if(!cv.children.length)cv.textContent=lang==='ko'?'추후 이력 입력 예정':'CV to be added'}const pdf=$('#cv-download');if(pdf){pdf.hidden=!media(profile.cvPdf);if(!pdf.hidden)pdf.href=media(profile.cvPdf)}const contact=$('#profile-contact');if(contact&&(profile.email||profile.instagram)){contact.replaceChildren();if(profile.email){const a=document.createElement('a');a.href='mailto:'+profile.email;a.textContent=profile.email;contact.append(a)}if(/^https:\/\//.test(profile.instagram||'')){const a=document.createElement('a');a.href=profile.instagram;a.textContent='Instagram ↗';contact.append(document.createTextNode('  ·  '),a)}}}
 function setLang(l){lang=l;document.documentElement.lang=l;try{localStorage.setItem('portfolio-lang',l)}catch{}document.querySelectorAll('[data-ko]').forEach(el=>el.textContent=el.dataset[l]);document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));render();renderDetail();renderProfile()}
 document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
