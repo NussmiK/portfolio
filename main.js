@@ -23,6 +23,57 @@ function safeUrl(v){try{const u=new URL(v);return ['https:','http:'].includes(u.
 function youtube(v){try{const u=new URL(v);let id='';if(u.hostname==='youtu.be')id=u.pathname.split('/')[1];else if(['youtube.com','www.youtube.com','m.youtube.com','www.youtube-nocookie.com'].includes(u.hostname))id=u.searchParams.get('v')||u.pathname.match(/^\/(?:embed|shorts|live)\/([^/]+)/)?.[1];return /^[\w-]{11}$/.test(id||'')?'https://www.youtube-nocookie.com/embed/'+id:''}catch{return ''}}
 function figure(b){if(!media(b.image))return null;const f=node('figure');f.append(image(b.image,tr(b,'alt')||tr(b,'caption')));if(tr(b,'caption'))f.append(node('figcaption',tr(b,'caption')));return f}
 function renderBlocks(container,blocks){if(!container)return;container.replaceChildren();for(const b of Array.isArray(blocks)?blocks:[]){if(!b)continue;const el=node('section','','content-block block-'+b._block);const heading=tr(b,'heading');if(heading)el.append(node('h2',heading));switch(b._block){case 'text':if(tr(b,'text'))el.append(node('p',tr(b,'text')));break;case 'image':{const f=figure(b);if(f)el.append(f);break}case 'gallery':{const grid=node('div','','block-gallery');for(const g of b.images||[]){const f=figure(g);if(f)grid.append(f)}if(grid.children.length)el.append(grid);break}case 'video':{const url=youtube(b.url);if(url){const iframe=node('iframe');iframe.src=url;iframe.title=heading||'YouTube video';iframe.loading='lazy';iframe.allowFullscreen=true;iframe.referrerPolicy='strict-origin-when-cross-origin';el.append(iframe);if(tr(b,'caption'))el.append(node('p',tr(b,'caption'),'block-caption'))}break}case 'pdf':case 'link':{const url=b._block==='pdf'?media(b.file):safeUrl(b.url);if(url){const a=node('a',tr(b,'label')||(b._block==='pdf'?'PDF / File':'External link')+' ↗','block-link');a.href=url;a.target='_blank';a.rel='noopener noreferrer';el.append(a)}break}case 'quote':if(tr(b,'text')){el.append(node('blockquote',tr(b,'text')));if(tr(b,'source'))el.append(node('cite',tr(b,'source')))}break;case 'divider':el.append(node('div',tr(b,'label'),'section-head'));break;default:continue}if(el.children.length)container.append(el)}}
+// In-page photo viewer for the dedicated bottom gallery (no new tabs).
+let galleryViewer=null;
+function openGalleryViewer(items,index,trigger){
+  if(galleryViewer?.open)galleryViewer.close();
+  const dialog=node('dialog','','photo-lightbox');
+  galleryViewer=dialog;
+  const korean=lang==='ko';
+  dialog.setAttribute('aria-label',korean?'사진 갤러리 확대 보기':'Photo gallery viewer');
+  const panel=node('div','','photo-lightbox-panel');
+  const toolbar=node('div','','photo-lightbox-toolbar');
+  const counter=node('span','','photo-lightbox-counter');
+  counter.setAttribute('aria-live','polite');
+  const close=node('button','×','photo-lightbox-close');
+  close.type='button';close.setAttribute('aria-label',korean?'닫기':'Close');
+  toolbar.append(counter,close);
+  const stage=node('div','','photo-lightbox-stage');
+  const prev=node('button','‹','photo-lightbox-nav');
+  const next=node('button','›','photo-lightbox-nav');
+  prev.type=next.type='button';
+  prev.setAttribute('aria-label',korean?'이전 사진':'Previous photo');
+  next.setAttribute('aria-label',korean?'다음 사진':'Next photo');
+  const photo=node('img','','photo-lightbox-image');
+  photo.draggable=false;
+  const caption=node('div','','photo-lightbox-caption');
+  caption.setAttribute('aria-live','polite');
+  const hint=node('div',items.length>1?(korean?'← → 사진 이동 · ESC 닫기':'← → Navigate · ESC Close'):(korean?'ESC 닫기':'ESC Close'),'photo-lightbox-hint');
+  stage.append(prev,photo,next);panel.append(toolbar,stage,caption,hint);dialog.append(panel);
+  const show=i=>{
+    index=(i+items.length)%items.length;
+    const g=items[index];
+    photo.src=media(g.image);photo.alt=g.viewerAlt||'';
+    caption.textContent=tr(g,'caption');caption.hidden=!caption.textContent;
+    counter.textContent=`${index+1} / ${items.length}`;
+    prev.disabled=next.disabled=items.length<2;
+    prev.style.visibility=next.style.visibility=items.length<2?'hidden':'visible';
+  };
+  close.onclick=()=>dialog.close();prev.onclick=()=>show(index-1);next.onclick=()=>show(index+1);
+  dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+  dialog.addEventListener('keydown',e=>{
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(index+(e.key==='ArrowLeft'?-1:1))}
+  });
+  let touch=null;
+  photo.addEventListener('touchstart',e=>{const p=e.changedTouches[0];touch={x:p.clientX,y:p.clientY}},{passive:true});
+  photo.addEventListener('touchend',e=>{if(!touch)return;const p=e.changedTouches[0],dx=p.clientX-touch.x,dy=p.clientY-touch.y;touch=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3&&items.length>1)show(index+(dx<0?1:-1))},{passive:true});
+  photo.addEventListener('touchcancel',()=>{touch=null});
+  dialog.addEventListener('close',()=>{
+    dialog.remove();if(galleryViewer===dialog){galleryViewer=null;document.documentElement.classList.remove('photo-lightbox-open');if(trigger.isConnected)trigger.focus({preventScroll:true})}
+  },{once:true});
+  show(index);document.body.append(dialog);document.documentElement.classList.add('photo-lightbox-open');
+  dialog.showModal();close.focus({preventScroll:true});
+}
 // Dedicated bottom gallery; existing cover remains the list thumbnail.
 function renderProjectGallery(p){
   const section=$('#project-cover'), blocks=$('#project-blocks');
@@ -41,12 +92,14 @@ function renderProjectGallery(p){
   section.append(node('div','PHOTO GALLERY','section-head'));
   section.append(node('h2',lang==='ko'?'사진 갤러리':'Photo Gallery','photo-gallery-title'));
   const grid=node('div','','detail-photo-grid');
-  for(const g of items){
+  const viewerItems=items.map(g=>({...g,viewerAlt:tr(g,'alt')||tr(g,'caption')||projectTitle(p)}));
+  for(const [index,g] of viewerItems.entries()){
     const f=node('figure');
-    const a=node('a','','photo-gallery-link');
-    a.href=media(g.image);a.target='_blank';a.rel='noopener noreferrer';
-    const alt=tr(g,'alt')||tr(g,'caption')||projectTitle(p);
-    a.setAttribute('aria-label',alt+(lang==='ko'?' — 원본 이미지 열기 (새 탭)':' — Open original image (new tab)'));
+    const a=node('button','','photo-gallery-link');a.type='button';
+    const alt=g.viewerAlt;
+    a.setAttribute('aria-label',alt+(lang==='ko'?' — 확대 보기':' — View enlarged'));
+    a.setAttribute('aria-haspopup','dialog');
+    a.onclick=()=>openGalleryViewer(viewerItems,index,a);
     a.append(image(g.image,alt));f.append(a);
     const caption=tr(g,'caption');if(caption)f.append(node('figcaption',caption));
     grid.append(f);
