@@ -51,14 +51,57 @@ body{background:#0f1015;isolation:isolate}.space-background{position:fixed;inset
 /* V.05 editorial content blocks */
 .content-blocks{min-width:0}.content-block{margin:0 0 40px;min-width:0;overflow-wrap:anywhere}.detail-main .content-block{margin-bottom:65px}.content-block h2{font-size:clamp(24px,3.6vw,46px);line-height:1.2;margin:0 0 20px}.content-block p{white-space:pre-wrap;line-height:1.85}.content-block figure{margin:0}.content-block img{display:block;width:100%;height:auto;max-width:960px}.content-block figcaption,.block-caption,.content-block cite{font-size:12px;color:#b5b1a9;margin-top:10px}.block-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.content-block iframe{width:100%;aspect-ratio:16/9;border:0;max-width:960px}.block-link{display:inline-block;border-bottom:1px solid #ffffff55;padding:10px 0;color:#e7c491}.block-quote blockquote{margin:0;border-left:1px solid var(--gold);padding:8px 24px;font-size:clamp(20px,3vw,34px);white-space:pre-wrap;line-height:1.5}.block-divider .section-head{border-color:#ffffff35;min-height:1px}.about-grid .content-block h2{font-size:clamp(20px,2.5vw,32px)}@media(max-width:700px){.block-gallery{grid-template-columns:1fr}.detail-main .content-block{margin-bottom:40px}}
 
-/* Detail-only editorial layout update; home and solar graphics unchanged. */
-.detail-main #project-title{font-size:clamp(32px,3.7vw,48px);line-height:1.2;letter-spacing:-.045em;white-space:nowrap;word-break:keep-all;overflow-wrap:normal;margin:32px 0 32px}
-.detail-main #project-title.title-wrap{white-space:normal;overflow-wrap:anywhere}
-.project-intro-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;margin-bottom:48px;align-items:start}
-.project-intro-grid.has-poster{grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(24px,5vw,72px)}
-.project-intro-copy{min-width:0}.detail-main #project-summary{margin:0 0 32px;font-size:16px;max-width:none;word-break:keep-all;overflow-wrap:anywhere}
-.detail-main #project-cover{margin:0;max-width:100%;min-width:0}.detail-main #project-cover[hidden]{display:none}.detail-main #project-cover .cover{background:transparent!important;display:block}.detail-main #project-cover img{width:100%;height:auto;max-height:720px;object-fit:contain;object-position:top center}
-.detail-main .content-block h2{font-size:clamp(22px,2.2vw,28px);line-height:1.35;letter-spacing:-.035em;word-break:keep-all;overflow-wrap:anywhere;margin:0 0 16px}
-.detail-main .content-block p{font-size:16px;max-width:none;line-height:1.85;word-break:keep-all;overflow-wrap:anywhere}.detail-main .project-leading .content-block{margin-bottom:32px}.detail-main .project-leading .content-block:last-child{margin-bottom:0}
-.detail-main .block-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.detail-main .block-gallery img{width:100%;height:auto}
-@media(max-width:700px){.detail-main #project-title{font-size:clamp(25px,6vw,34px);white-space:normal;overflow-wrap:anywhere;margin:24px 0}.project-intro-grid.has-poster{grid-template-columns:1fr;gap:24px}.project-intro-grid.has-poster #project-cover{grid-row:1}.detail-main #project-cover img{max-height:550px}.detail-main .block-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* V.06 dynamic project filters and CV sections */
+.cover .featured-label{position:absolute;right:12px;top:12px;z-index:2;background:#101115d9;color:#f1e3ca;font-size:9px;letter-spacing:.12em;padding:6px 8px;max-width:none}.empty-projects{grid-column:1/-1;color:#b5b1a9;font-size:14px;margin:20px 0}.project-meta span{min-width:0;overflow-wrap:anywhere}.project-meta small{flex-shrink:0}.cv-section{margin:0 0 44px}.cv-section-title{font-size:clamp(18px,2.6vw,30px);font-weight:400;margin:0 0 14px}.cv-row.cv-entry{grid-template-columns:minmax(90px,1fr) minmax(0,4fr);gap:22px}.cv-entry-description{color:#b5b1a9;font-size:13px;margin:8px 0 0;line-height:1.65;white-space:pre-wrap}.cv-year{color:#b5b1a9;font-size:13px}@media(max-width:700px){.cv-row.cv-entry{grid-template-columns:76px minmax(0,1fr);gap:12px}}
+
+/* Selected Projects: keep original image proportions, including portrait posters. */
+#projects .cover.has-image{background:#17181c!important;}
+#projects .cover.has-image img{object-fit:contain;object-position:center;}
+
+/* Dedicated detail-page photo gallery; preserve uncropped images and original SP fix. */
+.detail-main #project-cover.detail-photo-gallery{max-width:none;margin:72px 0 75px}
+.detail-photo-gallery[hidden]{display:none!important}
+.detail-photo-gallery .section-head{border-color:#ffffff35}
+.photo-gallery-title{font-size:clamp(27px,4vw,49px);margin:28px 0 30px}
+.detail-photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 24px}
+.detail-photo-grid figure{min-width:0;margin:0}
+.photo-gallery-link{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;overflow:hidden;background:#17181c;border:1px solid #ffffff15}
+.photo-gallery-link img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+.photo-gallery-link:hover{border-color:#e6ae65}
+.detail-photo-grid figcaption{font-size:12px;color:#b5b1a9;line-height:1.6;margin-top:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:700px){.detail-photo-grid{grid-template-columns:1fr;gap:24px}.detail-main #project-cover.detail-photo-gallery{margin:48px 0 55px}}
+
+/* V.06 gallery lightbox — viewport-contained, uncropped image viewer. */
+.photo-gallery-link{width:100%;padding:0;cursor:zoom-in!important}
+html.photo-lightbox-open{overflow:hidden;scrollbar-gutter:stable}
+html.photo-lightbox-open #satelliteCursor{visibility:hidden}
+.photo-lightbox{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(92vw,1120px);max-width:92vw;max-height:94dvh;padding:0;border:1px solid #ffffff28;border-radius:4px;background:#101115;color:#efede8;overflow:auto;box-shadow:0 18px 100px #0009;cursor:auto!important;overscroll-behavior:contain}
+.photo-lightbox::backdrop{background:rgba(4,5,8,.79);backdrop-filter:blur(3px)}
+.photo-lightbox[open]{animation:photo-viewer-enter .2s ease-out}
+@keyframes photo-viewer-enter{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:scale(1)}}
+.photo-lightbox-panel{padding:12px 16px 14px}
+.photo-lightbox-toolbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.photo-lightbox-counter,.photo-lightbox-hint{font-size:11px;letter-spacing:.08em;color:#b5b1a9}
+.photo-lightbox-close,.photo-lightbox-nav{display:grid;place-items:center;border:1px solid #ffffff35;border-radius:50%;width:40px;height:40px;padding:0;line-height:1;color:#efede8;background:#101115;font-size:29px;cursor:pointer!important}
+.photo-lightbox-close:hover,.photo-lightbox-nav:hover{color:var(--gold);border-color:var(--gold)}
+.photo-lightbox-stage{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:12px;align-items:center;justify-items:center}
+.photo-lightbox-image{display:block;max-width:100%;width:100%;height:min(68vh,720px);height:min(68dvh,720px);object-fit:contain;object-position:center;user-select:none;touch-action:pan-y pinch-zoom}
+.photo-lightbox-caption{text-align:center;font-size:13px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 48px 0;color:#d2cec6}
+.photo-lightbox-hint{text-align:center;margin-top:12px}
+@media(max-width:700px){.photo-lightbox{width:96vw;max-width:96vw}.photo-lightbox-panel{padding:9px 8px 12px}.photo-lightbox-stage{grid-template-columns:34px minmax(0,1fr) 34px;gap:3px}.photo-lightbox-nav{width:32px;height:36px;font-size:25px}.photo-lightbox-image{height:58dvh}.photo-lightbox-caption{margin:10px 8px 0}.photo-lightbox-hint{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.photo-lightbox[open]{animation:none}}
+
+/* V.06 detail-only editorial refinement. Existing gallery and solar styles remain intact. */
+.detail-main #project-title{font-size:clamp(24px,3.1vw,46px);line-height:1.25;letter-spacing:-.045em;word-break:keep-all;overflow-wrap:anywhere;max-width:100%;margin:30px 0 30px}
+.detail-editorial-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start;margin-top:24px}
+.detail-editorial-layout.has-poster{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.detail-editorial-copy,.detail-editorial-poster{min-width:0}
+.detail-editorial-copy #project-summary{margin:0 0 30px;font-size:16px;line-height:1.85;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
+.detail-editorial-copy #project-summary:empty{display:none}
+.detail-main #project-blocks .content-block h2{font-size:clamp(22px,2.1vw,28px);line-height:1.35;letter-spacing:-.035em;word-break:keep-all}
+.detail-main #project-blocks .content-block p{font-size:16px;line-height:1.85;word-break:keep-all;overflow-wrap:anywhere}
+.detail-editorial-poster figure{margin:0}
+.detail-poster-button{display:block;width:100%;padding:0;cursor:zoom-in!important}
+.detail-poster-button img{display:block;width:100%;height:auto;max-height:75vh;object-fit:contain;object-position:top center}
+.detail-main .photo-gallery-title{font-size:clamp(24px,2.5vw,32px);line-height:1.3;letter-spacing:-.035em}
+@media(max-width:700px){.detail-main #project-title{font-size:clamp(24px,5.5vw,36px);white-space:normal!important}.detail-editorial-layout.has-poster{grid-template-columns:minmax(0,1fr)}.detail-editorial-poster{grid-row:1}.detail-editorial-copy{grid-row:2}.detail-poster-button img{max-height:65vh}}
