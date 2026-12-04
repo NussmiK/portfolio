@@ -261,7 +261,8 @@ content:
       label: 임시 표지 색상
       type: string
     - name: image
-      label: 대표 이미지
+      label: 대표 이미지 (프로젝트 목록용)
+      description: 상세 페이지에서는 상단에 표시하지 않고 하단 갤러리에 자동 포함합니다.
       type: image
     - name: altKo
       label: 이미지 설명 (KR)
@@ -408,3 +409,25 @@ content:
         - name: labelEn
           label: 구분선 문구 (선택) (EN)
           type: string
+    - name: photoGallery
+      label: 하단 사진 갤러리 (전시 전경 · 포스터 · 기록 사진)
+      description: 사진을 추가하고 순서를 변경하세요. 대표 이미지는 이 목록에 없으면 마지막에 자동 표시됩니다.
+      type: object
+      list: true
+      fields:
+      - name: image
+        label: 사진
+        type: image
+        required: true
+      - name: altKo
+        label: 대체 텍스트 (KR)
+        type: string
+      - name: altEn
+        label: 대체 텍스트 (EN)
+        type: string
+      - name: captionKo
+        label: 사진 설명 (KR)
+        type: string
+      - name: captionEn
+        label: 사진 설명 (EN)
+        type: string
