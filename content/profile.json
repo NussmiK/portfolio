@@ -1,0 +1,20 @@
+{
+  "nameFirst": "Taeyang",
+  "nameLast": "Kim",
+  "subtitleKo": "김태양 / 문화예술 기획",
+  "subtitleEn": "Cultural planner & curator",
+  "introKo": "문화예술이 사회와 관계 맺는 방식에 관심을 두고 있습니다.",
+  "introEn": "I explore how art and culture engage with society.",
+  "portrait": "",
+  "email": "",
+  "instagram": "",
+  "cvPdf": "",
+  "cv": [],
+  "blocks": [
+    {
+      "_block": "text",
+      "textKo": "전시기획, 문화 연구, 매체 실험을 중심으로 활동합니다. 이 소개문은 추후 수정할 예정입니다.",
+      "textEn": "My practice spans curatorial work, cultural research and media experimentation. This introduction is provisional."
+    }
+  ]
+}
