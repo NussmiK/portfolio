@@ -96,8 +96,8 @@
         "works"
       ],
       "featured": false,
-      "ko": "신체 유지 프로젝트",
-      "en": "Body Maintenance",
+      "ko": "선택된 신체: 진단과 유지",
+      "en": "Selected Body: Diagnosis & Maintenance",
       "year": "2026",
       "cover": "Body\nMaintenance",
       "color": "#aab6b2",
@@ -105,52 +105,11 @@
       "descEn": "A media experiment exploring the body and social conditions through personal medical records.",
       "blocks": [
         {
-          "headingKo": "기획 배경 및 목적",
-          "headingEn": "Background & concept",
+          "headingKo": "작가노트",
+          "headingEn": "Statement",
+          "textKo": "이 작업은 오랜 시간 축적된 개인의 의료기록에서 시작되었다. 진료 차트와 영상, 치료비와 보험 적용 내역을 다시 들여다보면서, 의료기록에는 단순히 한 사람의 질병이나 치료 이력만이 기록되는 것이 아니라는 사실에 주목하게 되었다.\n\n한 사람의 몸에는 태어날 때부터 주어진 신체조건이 있고, 그 몸을 둘러싼 국가의 의료제도와 보험체계가 있으며, 치료를 감당할 수 있는 경제적 환경과 주변의 돌봄이 존재한다. 같은 신체적 문제를 가지고 있더라도 어떤 국가와 제도 안에서 살아가는지, 어떤 지원과 자원에 접근할 수 있는지에 따라 치료의 시기와 방법, 비용과 이후의 관리 과정은 달라질 수 있다. 그 위에서 개인은 다시 자신의 몸을 어떻게 관리하고 유지할 것인지 선택한다.\n\n따라서 현재의 몸은 온전히 개인의 선택만으로 만들어진 결과도, 반대로 태어날 때부터 결정된 결과도 아니다. 선천적 조건, 사회적 환경, 제도, 경제적 자원, 타인의 돌봄과 개인의 선택이 지속적으로 교차하며 몸의 상태를 만들어간다. 의료기록은 이러한 조건들이 시간 속에서 몸에 어떻게 개입하고 축적되었는지를 보여주는 하나의 기록으로 읽힐 수 있다.\n\n《눈떠봤더니 : BODY TEST》는 이러한 문제의식을 의료기록 자체의 재현이 아니라, 몸을 측정하고 평가하는 인터랙티브 시스템으로 번역한다. 관객이 카메라 앞에 서면 시스템은 CARE, INTERVIEW, CORRECTION, CONFLICT로 이어지는 일련의 신체 동작을 요구한다. 관객은 주어진 위치와 자세에 자신의 몸을 맞추고, 수정하고, 다시 시도한다.\n\n처음에는 타인을 쓰다듬는 돌봄의 동작에서 출발하지만, 이후에는 ‘자신감 있는 자세’와 같이 사회적으로 학습된 몸의 이미지를 요구하고, 점차 자세를 세밀하게 교정하며, 마지막에는 동시에 충족하기 어려운 기준을 제시한다. 시스템은 모든 관객에게 동일한 기준을 제시하지만, 그 기준을 수행하는 몸은 서로 다른 조건과 경험을 지니고 있다.\n\n이 과정에서 통과하지 못하거나 수정되었던 몸의 자세는 사라지지 않고 스켈레톤 형태의 흔적으로 축적된다. 마지막에는 관객의 모습이 하나의 기록 사진처럼 포착되고, 그 위에 수행 과정에서 남겨진 신체의 흔적이 중첩된다. 수정 횟수와 재시도, 흔적의 수, 시스템 내부의 충돌 역시 하나의 ‘진단 리포트’로 제시된다.\n\n그러나 이 진단이 평가하려는 것은 관객의 신체 능력이 아니다. 오히려 질문의 대상은 몸을 바라보고 분류하고 교정하는 기준과 시스템이다. 우리는 흔히 현재 드러난 몸의 상태를 개인의 능력이나 선택의 결과처럼 받아들이지만, 그 몸에는 개인이 선택할 수 없었던 조건들과 사회적 환경, 제도적 개입이 함께 남아 있다.\n\n이 작업은 결국 하나의 질문으로 돌아간다.\n\n지금의 나를 이루는 것들 중, 내가 선택한 것은 얼마나 되는가.\n\n몸은 개인이 선택한 것과 선택하지 않은 것이 함께 축적된 기록이다.\n\n태어난 조건은 선택할 수 없고, 그 흔적은 몸에 남아있다.",
+          "textEn": "This work began with my personal medical records accumulated over a long period of time. As I revisited medical charts, images, treatment expenses, and records of insurance coverage, I came to focus on the fact that medical records document far more than an individual’s illnesses or history of treatment.\n\nA person’s body is shaped by physical conditions given at birth, the national healthcare and insurance systems surrounding that body, the economic circumstances that determine whether treatment is affordable, and the care provided by others. Even when two people face the same physical condition, the timing, methods, costs, and long-term management of treatment may differ depending on the country and institutional system in which they live, as well as the support and resources available to them. Within these conditions, individuals must still make choices about how to manage and maintain their own bodies.\n\nThe body as it exists in the present, therefore, is neither entirely the result of individual choice nor something fully determined at birth. Innate physical conditions, social environments, institutions, economic resources, the care of others, and personal choices continually intersect to shape the state of the body. Medical records can be read as traces of how these different conditions have intervened in and accumulated within the body over time.\n\nWaking Up to Find Myself: BODY TEST translates this inquiry not through a direct representation of medical records, but through an interactive system that measures and evaluates the body. When a participant stands in front of the camera, the system asks them to perform a sequence of bodily tasks: CARE, INTERVIEW, CORRECTION, and CONFLICT. The participant attempts to align their body with the positions and postures presented on the screen, repeatedly adjusting and trying again.\n\nThe sequence begins with a gesture of care, resembling the act of gently stroking another person. It then moves toward socially learned images of the body, such as a “confident posture,” followed by increasingly precise bodily corrections. In the final stage, the system presents criteria that are difficult to satisfy simultaneously. Although every participant is subjected to the same set of standards, the bodies attempting to meet those standards carry different conditions and histories.\n\nThroughout this process, postures that fail to pass or require correction do not disappear. Instead, they accumulate on the screen as skeletal traces. At the end, the participant’s image is captured in the form of a record photograph, overlaid with the bodily traces produced during the test. The number of corrections, retries, residual traces, and conflicts within the system are then presented together as a “diagnostic report.”\n\nThis diagnosis, however, is not intended to assess the participant’s physical ability. Rather, it turns attention toward the standards and systems through which bodies are observed, classified, and corrected. We often understand the visible condition of a body as the result of individual ability or personal choice. Yet every body also bears the traces of conditions the individual could not choose, as well as the social environments and institutional interventions that have shaped it.\n\nUltimately, the work returns to a single question:\n\nHow much of what makes me who I am was actually chosen by me?\n\nThe body is a record in which both what we choose and what we cannot choose are accumulated together.\n\nWe cannot choose the conditions into which we are born, and their traces remain in the body.",
           "_block": "text"
-        },
-        {
-          "headingKo": "역할 및 기여",
-          "headingEn": "Role & contribution",
-          "_block": "text"
-        },
-        {
-          "headingKo": "진행 과정",
-          "headingEn": "Process",
-          "_block": "text"
-        },
-        {
-          "headingKo": "결과 및 기록",
-          "headingEn": "Outcome & documentation",
-          "_block": "text"
-        }
-      ]
-    },
-    {
-      "id": "local",
-      "categories": [
-        "research-writing"
-      ],
-      "featured": false,
-      "ko": "인천 지역문화 콘텐츠의 지속을 위한  공공·민간 협력 구조 연구",
-      "en": "A Study on Public–Private Collaboration Structures for the Sustainability of Local Cultural Content in Incheon",
-      "year": "2026",
-      "image": "/assets/uploads/문콘논문.png",
-      "descKo": "상명대학교 문화콘텐츠연계전공 학부 졸업 논문",
-      "descEn": "Undergraduate Thesis, Interdisciplinary Major in Cultural Contents, Sangmyung University",
-      "blocks": [
-        {
-          "headingKo": "국문초록",
-          "headingEn": "abstract",
-          "textKo": "본 연구는 인천 지역문화행사의 지속을 위한 공공·민간 협력 조건을 검토하였다. 2024년 \n인천문화재단과 인천 스펙타클의 사업 기록을 유형화하고, 주요 사례와 관계자 면담을 \n분석하였다. 그 결과 공공지원은 기획지원·사업 의뢰 등 서로 다른 운영 방식으로 \n이루어졌으며, 협력의 명칭만으로 실제 결정 권한을 판단하기 어려웠다. 또한 민간이 축적한 \n편집·교육 역량이 시민의 지역 기록물 제작에 활용되는 사례를 확인하였다. 이에 공정한 \n선정과 기획 권한·보상 기준의 명확화, 사업 종료 후 기록과 참여 활동을 살피는 성과평가의 \n필요성을 제안한다.",
-          "textEn": "This study examines the conditions for public–private collaboration to sustain local cultural events in Incheon. It categorizes the 2024 project records of the Incheon Foundation for Arts and Culture and Incheon Spectacle, analyzing key cases and interviews with relevant stakeholders. The findings reveal that public support operated through different mechanisms, including planning support and project commissioning, and that the actual distribution of decision-making authority could not be determined solely by the designation of collaborative arrangements. The study also identifies cases in which editorial and educational expertise accumulated by private-sector actors was utilized to facilitate citizens’ production of local cultural records. Based on these findings, this study emphasizes the need for fair selection processes, clearly defined planning authority and compensation standards, and performance evaluation that takes into account documentation and participatory activities beyond the completion of individual projects.",
-          "_block": "text"
-        },
-        {
-          "file": "/assets/uploads/문화콘텐츠연계전공 학위논문_김태양_최종.pdf",
-          "labelKo": "인천 지역문화 콘텐츠의 지속을 위한  공공·민간 협력 구조 연구",
-          "labelEn": "A Study on Public–Private Collaboration Structures for the Sustainability of Local Cultural Content in Incheon",
-          "_block": "pdf"
         }
       ]
     },
