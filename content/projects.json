@@ -132,17 +132,16 @@
         "research-writing"
       ],
       "featured": false,
-      "ko": "인천 지역문화행사 연구",
-      "en": "Local Cultural Research",
+      "ko": "인천 지역문화 콘텐츠의 지속을 위한  공공·민간 협력 구조 연구",
+      "en": "A Study on Public–Private Collaboration Structures for the Sustainability of Local Cultural Content in Incheon",
       "year": "2026",
-      "cover": "Local\nCulture",
-      "color": "#d4c3a8",
+      "image": "/assets/uploads/문콘논문.png",
       "descKo": "상명대학교 문화콘텐츠연계전공 학부 졸업 논문",
       "descEn": "Undergraduate Thesis, Interdisciplinary Major in Cultural Contents, Sangmyung University",
       "blocks": [
         {
           "headingKo": "국문초록",
-          "headingEn": "Outcome & documentation",
+          "headingEn": "abstract",
           "textKo": "본 연구는 인천 지역문화행사의 지속을 위한 공공·민간 협력 조건을 검토하였다. 2024년 \n인천문화재단과 인천 스펙타클의 사업 기록을 유형화하고, 주요 사례와 관계자 면담을 \n분석하였다. 그 결과 공공지원은 기획지원·사업 의뢰 등 서로 다른 운영 방식으로 \n이루어졌으며, 협력의 명칭만으로 실제 결정 권한을 판단하기 어려웠다. 또한 민간이 축적한 \n편집·교육 역량이 시민의 지역 기록물 제작에 활용되는 사례를 확인하였다. 이에 공정한 \n선정과 기획 권한·보상 기준의 명확화, 사업 종료 후 기록과 참여 활동을 살피는 성과평가의 \n필요성을 제안한다.",
           "textEn": "This study examines the conditions for public–private collaboration to sustain local cultural events in Incheon. It categorizes the 2024 project records of the Incheon Foundation for Arts and Culture and Incheon Spectacle, analyzing key cases and interviews with relevant stakeholders. The findings reveal that public support operated through different mechanisms, including planning support and project commissioning, and that the actual distribution of decision-making authority could not be determined solely by the designation of collaborative arrangements. The study also identifies cases in which editorial and educational expertise accumulated by private-sector actors was utilized to facilitate citizens’ production of local cultural records. Based on these findings, this study emphasizes the need for fair selection processes, clearly defined planning authority and compensation standards, and performance evaluation that takes into account documentation and participatory activities beyond the completion of individual projects.",
           "_block": "text"
@@ -161,33 +160,25 @@
         "research-writing"
       ],
       "featured": false,
-      "ko": "박물관의 디지털 전환 연구",
-      "en": "Museum Digital Transformation",
+      "ko": "디지털전환 시대 박물관의 변화와 과제",
+      "en": "Changes and Challenges Facing Museums in the Era of Digital Transformation",
       "year": "2026",
-      "cover": "Beyond the\nMuseum",
-      "color": "#b9c0c9",
-      "descKo": "박물관의 디지털 전환과 교육 콘텐츠를 다루는 연구.",
-      "descEn": "Research into museum digital transformation and educational content.",
+      "image": "/assets/uploads/역콘논문.png",
+      "descKo": "상명대학교 역사콘텐츠전공 학부 졸업 논문",
+      "descEn": "Undergraduate Thesis, Major in Historical Contents, Sangmyung University",
       "blocks": [
         {
-          "headingKo": "기획 배경 및 목적",
-          "headingEn": "Background & concept",
+          "headingKo": "국문초록",
+          "headingEn": "abstract",
+          "textKo": "본 연구는 코로나19 전후 국내 국·공립박물관의 디지털 전환을 박물관의 기능과 \n운영 책임을 중심으로 고찰한다. 국내 사례연구와 국제 조사보고서를 통해 자료 관\n리, 전시·교육, 관람 경험과 소통의 변화를 분석하였다. 그 결과 온라인 전시와 디\n지털 콘텐츠의 확대는 박물관 활동의 범위를 넓혔으나, 기존 전시의 단순 재현과 \n관람 효과 검증의 부족, 유지관리의 문제가 확인되었다. 이에 기술 도입 실적보다 \n학예적 해석의 충실성, 관람객의 접근과 이해, 장기 운영 역량을 평가 기준으로 삼\n는 박물관 중심의 전환 방향을 제시한다.",
+          "textEn": "This study examines the digital transformation of national and public museums in South Korea before and after the COVID-19 pandemic, focusing on their institutional functions and operational responsibilities. Drawing on domestic case studies and international survey reports, it analyzes changes in collections management, exhibitions and education, visitor experience, and communication. The findings indicate that the expansion of online exhibitions and digital content has broadened the scope of museum activities. However, challenges remain, including the mere replication of existing exhibitions, insufficient evaluation of visitor outcomes, and ongoing maintenance issues. Accordingly, this study proposes a museum-centered approach to digital transformation that prioritizes the quality of curatorial interpretation, visitor accessibility and understanding, and long-term operational capacity as evaluation criteria, rather than achievements in technological adoption alone.",
           "_block": "text"
         },
         {
-          "headingKo": "역할 및 기여",
-          "headingEn": "Role & contribution",
-          "_block": "text"
-        },
-        {
-          "headingKo": "진행 과정",
-          "headingEn": "Process",
-          "_block": "text"
-        },
-        {
-          "headingKo": "결과 및 기록",
-          "headingEn": "Outcome & documentation",
-          "_block": "text"
+          "file": "/assets/uploads/역사콘텐츠전공_학사학위논문_김태양_최종.pdf",
+          "labelKo": "디지털전환 시대 박물관의 변화와 과제",
+          "labelEn": "Changes and Challenges Facing Museums in the Era of Digital Transformation",
+          "_block": "pdf"
         }
       ]
     },
