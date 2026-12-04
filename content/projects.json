@@ -87,9 +87,6 @@
           "image": "/assets/uploads/답사.jpg",
           "captionKo": "현장답사",
           "captionEn": "Site Visit"
-        },
-        {
-          "image": "/assets/uploads/비정형프로토콜 포스터-1.png"
         }
       ]
     },
@@ -198,6 +195,69 @@
           "headingKo": "결과 및 기록",
           "headingEn": "Outcome & documentation",
           "_block": "text"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "categories": [
+        "exhibitions"
+      ],
+      "featured": false,
+      "ko": "무슨 꿈을 그렇게 오래꿧는지 여름을 다 보내버렸지 뭐야",
+      "en": "What Dream Had Kept Me Dreaming All Summer?",
+      "year": "2026",
+      "image": "/assets/uploads/포스터.jpg",
+      "blocks": [
+        {
+          "headingKo": "전시서문",
+          "headingEn": "Curatorial Statement",
+          "textKo": "찬란했던 시절은 늘 한낮의 나른한 낮잠처럼 순식간에 지나가고, 세월의 분기점에 서서야 비로소 가슴 깊이 묻어둔 유년의 환상을 돌아보게 된다. 저마다의 생을 살아내느라 속절없이 흘려보낸 지난날의 꿈들은 어쩌면 사라진 것이 아니라, 깨어나지 못한 몽상(夢想)의 형태로 침묵하고 있었을 뿐이다.\n\n‘다시그린 프로젝트’는 그 아득한 침묵의 시간을 인공지능이라는 낯선 붓으로 다시 깨워내는 시도다. 어르신들의 기억 저편에 머물러 있던 어린 날의 상상과 순수한 환영들은 기술의 결을 타고 생생한 형상으로 되살아나, 지나간 시간 위에 새로운 숨결을 불어넣는다.\n\n기억의 조각들을 함께 거닐며, 우리 각자의 마음속에 여전히 머물러 있는 찬란한 꿈을 다시금 마주하는 시간이 되기를 바란다.",
+          "textEn": "The most radiant days of our lives slip away as swiftly as a languid afternoon nap. Only when we arrive at a turning point in life do we begin to look back upon the childhood fantasies buried deep within our hearts. Perhaps the dreams we reluctantly let slip away while navigating our own lives have not disappeared, but have merely remained silent, lingering as reveries yet to awaken.\n\nThe Dasigrin Project seeks to awaken those distant years of silence, wielding artificial intelligence as an unfamiliar paintbrush. Childhood imaginings and innocent visions long tucked away in the memories of older adults are brought vividly back to life through the medium of technology, breathing new life into the passage of time.\n\nAs we wander together through these fragments of memory, may this exhibition offer us a moment to rediscover the radiant dreams that still reside within each of our hearts.",
+          "_block": "text"
+        },
+        {
+          "url": "https://www.jongnonews.com/news/articleView.html?idxno=2332",
+          "labelKo": "\"AI로 내 꿈을 그렸어요\"...종로종합사회복지관 어르신들의 변신",
+          "labelEn": "“I Painted My Dreams with AI”: A New Chapter for Seniors at Jongno General Social Welfare Center",
+          "_block": "link"
+        }
+      ],
+      "photoGallery": [
+        {
+          "image": "/assets/uploads/1.jpg",
+          "captionKo": "전시전경 1",
+          "captionEn": "Exhibition View 1"
+        },
+        {
+          "image": "/assets/uploads/3-1.png",
+          "captionKo": "전시전경 2",
+          "captionEn": "Exhibition View 2"
+        },
+        {
+          "image": "/assets/uploads/2-1.png",
+          "captionKo": "전시전경 3",
+          "captionEn": "Exhibition View 3"
+        },
+        {
+          "image": "/assets/uploads/4-1.png",
+          "captionKo": "다시그린 X 참여작가 단체사진",
+          "captionEn": "Dasigreen Project × Participating Artists — Group Photo"
+        },
+        {
+          "image": "/assets/uploads/92EBB64A-B71A-4FC9-9671-BDE18B40DCF5_1_105_c.jpeg",
+          "captionKo": "오프닝 파티",
+          "captionEn": "Opening Reception"
+        },
+        {
+          "image": "/assets/uploads/DSC01069.JPG",
+          "captionKo": "작업기 1",
+          "captionEn": "Process Documentation 1"
+        },
+        {
+          "image": "/assets/uploads/DSC01077.JPG",
+          "captionKo": "작업기 2",
+          "captionEn": "Process Documentation 2"
         }
       ]
     }
