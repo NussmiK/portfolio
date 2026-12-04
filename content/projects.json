@@ -1,15 +1,41 @@
 {
+  "categories": [
+    {
+      "id": "exhibitions",
+      "labelEn": "Exhibitions",
+      "labelKo": ""
+    },
+    {
+      "id": "cultural-projects",
+      "labelEn": "Cultural Projects",
+      "labelKo": ""
+    },
+    {
+      "id": "works",
+      "labelEn": "Works",
+      "labelKo": ""
+    },
+    {
+      "id": "research-writing",
+      "labelEn": "Research & Writing",
+      "labelKo": ""
+    },
+    {
+      "id": "media-content",
+      "labelEn": "Media & Content",
+      "labelKo": ""
+    }
+  ],
   "projects": [
     {
       "id": "atypical",
-      "type": "curating",
       "ko": "비정형 프로토콜",
       "en": "Atypical Protocol",
       "cover": "Atypical\nProtocol",
       "color": "#c6c2b5",
       "descKo": "산업 공간과 동시대 예술의 접점을 탐색하는 전시기획. 전시 기록과 본인의 역할은 추후 추가합니다.",
       "descEn": "An exhibition exploring the intersection of industry and contemporary art. Documentation and credits to be added.",
-      "year": "2026",
+      "year": "2025",
       "image": "",
       "altKo": "",
       "altEn": "",
@@ -42,11 +68,14 @@
           "textKo": "",
           "textEn": ""
         }
-      ]
+      ],
+      "categories": [
+        "exhibitions"
+      ],
+      "featured": false
     },
     {
       "id": "body",
-      "type": "practice",
       "ko": "신체 유지 프로젝트",
       "en": "Body Maintenance",
       "cover": "Body\nMaintenance",
@@ -86,11 +115,14 @@
           "textKo": "",
           "textEn": ""
         }
-      ]
+      ],
+      "categories": [
+        "works"
+      ],
+      "featured": false
     },
     {
       "id": "local",
-      "type": "research",
       "ko": "인천 지역문화행사 연구",
       "en": "Local Cultural Research",
       "cover": "Local\nCulture",
@@ -130,11 +162,14 @@
           "textKo": "",
           "textEn": ""
         }
-      ]
+      ],
+      "categories": [
+        "research-writing"
+      ],
+      "featured": false
     },
     {
       "id": "museum",
-      "type": "research",
       "ko": "박물관의 디지털 전환 연구",
       "en": "Museum Digital Transformation",
       "cover": "Beyond the\nMuseum",
@@ -174,7 +209,11 @@
           "textKo": "",
           "textEn": ""
         }
-      ]
+      ],
+      "categories": [
+        "research-writing"
+      ],
+      "featured": false
     }
   ]
 }
