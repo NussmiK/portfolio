@@ -53,3 +53,7 @@ body{background:#0f1015;isolation:isolate}.space-background{position:fixed;inset
 
 /* V.06 dynamic project filters and CV sections */
 .cover .featured-label{position:absolute;right:12px;top:12px;z-index:2;background:#101115d9;color:#f1e3ca;font-size:9px;letter-spacing:.12em;padding:6px 8px;max-width:none}.empty-projects{grid-column:1/-1;color:#b5b1a9;font-size:14px;margin:20px 0}.project-meta span{min-width:0;overflow-wrap:anywhere}.project-meta small{flex-shrink:0}.cv-section{margin:0 0 44px}.cv-section-title{font-size:clamp(18px,2.6vw,30px);font-weight:400;margin:0 0 14px}.cv-row.cv-entry{grid-template-columns:minmax(90px,1fr) minmax(0,4fr);gap:22px}.cv-entry-description{color:#b5b1a9;font-size:13px;margin:8px 0 0;line-height:1.65;white-space:pre-wrap}.cv-year{color:#b5b1a9;font-size:13px}@media(max-width:700px){.cv-row.cv-entry{grid-template-columns:76px minmax(0,1fr);gap:12px}}
+
+/* Selected Projects: keep original image proportions, including portrait posters. */
+#projects .cover.has-image{background:#17181c!important;}
+#projects .cover.has-image img{object-fit:contain;object-position:center;}
