@@ -99,10 +99,9 @@
       "ko": "선택된 신체: 진단과 유지",
       "en": "Selected Body: Diagnosis & Maintenance",
       "year": "2026",
-      "cover": "Body\nMaintenance",
-      "color": "#aab6b2",
-      "descKo": "개인 의료 기록을 출발점으로 신체와 사회적 조건의 관계를 탐색하는 매체 실험.",
-      "descEn": "A media experiment exploring the body and social conditions through personal medical records.",
+      "image": "/assets/uploads/선택된 신체.png",
+      "descKo": "개인 의료 기록을 출발점으로 신체와 사회적 조건의 관계를 탐색하는 매체 실험, 인터렉티브 설치.",
+      "descEn": "A media experiment and interactive installation that explores the relationship between the body and social conditions, taking personal medical records as its point of departure.",
       "blocks": [
         {
           "headingKo": "작가노트",
