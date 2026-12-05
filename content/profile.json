@@ -17,23 +17,83 @@
   "cvSections": [
     {
       "titleKo": "학력",
-      "titleEn": "Education"
+      "titleEn": "Education",
+      "entries": [
+        {
+          "year": "2027",
+          "titleKo": "상명대학교 역사콘텐츠전공, 문화콘텐츠연계전공 학사",
+          "titleEn": "B.A., Historical Contents and Interdisciplinary Major in Cultural Contents, Sangmyung University"
+        }
+      ]
     },
     {
-      "titleKo": "주요 전시 및 프로젝트 기획",
-      "titleEn": "Exhibitions & Projects"
+      "titleKo": "전시기획",
+      "titleEn": "Exhibitions & Projects",
+      "entries": [
+        {
+          "year": "2026",
+          "titleKo": "《비정형 프로토콜》, 의왕스마트시티퀀텀, 2026.11.16.-11.30., 경기, 한국",
+          "titleEn": "Atypical Protocol, Uiwang Smart City Quantum, November 16–30, 2026, Gyeonggi-do, South Korea."
+        },
+        {
+          "year": "2026",
+          "titleKo": "《무슨 꿈을 그렇게 오래 꿨는지 여름을 다 보내버렸지 뭐야》, 종로종합사회복지관 AI 자조모임 연계전시, 2026.08.27.-2026.08.31., 서울, 한국",
+          "titleEn": "What Dream Did I Dream for So Long That the Summer Slipped Away?, Exhibition in Collaboration with the AI Self-Help Group at Jongno Social Welfare Center, August 27–31, 2026, Seoul, South Korea."
+        }
+      ]
     },
     {
-      "titleKo": "주요 활동 이력",
-      "titleEn": "Professional Experience"
+      "titleKo": "활동",
+      "titleEn": "Professional Activities",
+      "entries": [
+        {
+          "year": "2022",
+          "titleKo": "한국문화재단 궁중문화축전 자원활동가 ‘궁(宮)이둥이",
+          "titleEn": "Volunteer (Gung Idungi), Royal Culture Festival, Korea Cultural Heritage Foundation"
+        },
+        {
+          "year": "2022",
+          "titleKo": "궁중문화축전 온라인 서포터즈 ‘궁(宮)금단’",
+          "titleEn": "Online Supporter (Gunggeumdan), Royal Culture Festival"
+        },
+        {
+          "year": "2023",
+          "titleKo": "국립중앙박물관 상반기 청년멘토",
+          "titleEn": "Youth Mentor (First Half of the Year), National Museum of Korea"
+        },
+        {
+          "year": "2026",
+          "titleKo": "아시아프 아트 매니저 AAM, 조선일보문화사업",
+          "titleEn": "ASYAAF Art Manager (AAM), Chosun Ilbo Culture Business Group"
+        }
+      ]
     },
     {
       "titleKo": "교육 및 연수",
-      "titleEn": "Training & Professional Development"
+      "titleEn": "Training & Professional Development",
+      "entries": [
+        {
+          "year": "2025",
+          "titleKo": "인천아트플랫폼 IAP 도슨트 양성과정 수료",
+          "titleEn": "Completed the IAP Docent Training Program, Incheon Art Platform"
+        }
+      ]
     },
     {
       "titleKo": "수상",
-      "titleEn": "Awards"
+      "titleEn": "Awards",
+      "entries": [
+        {
+          "year": "2021",
+          "titleKo": "역사문화콘텐츠 경진대회 대상(안동대학교 LINC+사업단 주최)",
+          "titleEn": "Grand Prize, Historical and Cultural Content Competition (organized by the LINC+ Project Group, Andong National University)"
+        },
+        {
+          "year": "2024",
+          "titleKo": "육군 전투준비안전단 안전문화 캠페인 숏폼 공모전 우수상",
+          "titleEn": "Excellence Award, Safety Culture Campaign Short-Form Video Contest, Republic of Korea Army Combat Readiness and Safety Group"
+        }
+      ]
     }
   ]
 }
